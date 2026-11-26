@@ -29,7 +29,8 @@
           "path": [
             "users"
           ]
-        }
+        },
+        "description": "Crée un nouveau compte utilisateur sur la plateforme. Le corps de la requête doit contenir le prénom, le nom, l'adresse e-mail et la ville de l'utilisateur. Retourne l'objet utilisateur créé avec son identifiant unique."
       },
       "response": []
     },
@@ -46,7 +47,8 @@
           "path": [
             "users"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les utilisateurs enregistrés sur la plateforme. Retourne un tableau d'objets utilisateur avec leurs informations de base."
       },
       "response": []
     },
@@ -64,7 +66,8 @@
             "users",
             "6b07ff5cee94e4d858d59043"
           ]
-        }
+        },
+        "description": "Récupère le profil complet d'un utilisateur à partir de son identifiant unique passé dans l'URL. Retourne toutes les informations associées au compte (nom, e-mail, ville, bio, etc.)."
       },
       "response": []
     },
@@ -91,7 +94,8 @@
             "users",
             "6b07ff5cee94e4d858d59043"
           ]
-        }
+        },
+        "description": "Met à jour la biographie d'un utilisateur identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `bio` avec le nouveau texte de présentation."
       },
       "response": []
     },
@@ -109,7 +113,8 @@
             "users",
             "6b07ff5cee94e4d858d59043"
           ]
-        }
+        },
+        "description": "Supprime définitivement le compte d'un utilisateur à partir de son identifiant unique passé dans l'URL. Cette action est irréversible."
       },
       "response": []
     },
@@ -135,7 +140,8 @@
           "path": [
             "groups"
           ]
-        }
+        },
+        "description": "Crée un nouveau groupe sur la plateforme. Le corps de la requête doit contenir le nom, la description, le type (public/privé), les permissions des membres, ainsi que les listes d'administrateurs et de membres initiaux. Retourne l'objet groupe créé avec son identifiant unique."
       },
       "response": []
     },
@@ -152,7 +158,8 @@
           "path": [
             "groups"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les groupes disponibles sur la plateforme. Retourne un tableau d'objets groupe avec leurs informations principales (nom, type, membres, etc.)."
       },
       "response": []
     },
@@ -170,7 +177,8 @@
             "groups",
             "6b080332ee94e4d858d5905b"
           ]
-        }
+        },
+        "description": "Récupère les détails complets d'un groupe à partir de son identifiant unique passé dans l'URL. Retourne toutes les informations du groupe (nom, description, type, membres, administrateurs, etc.)."
       },
       "response": []
     },
@@ -197,7 +205,8 @@
             "groups",
             "6b080332ee94e4d858d5905b"
           ]
-        }
+        },
+        "description": "Met à jour la description d'un groupe identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `description` avec le nouveau texte de présentation du groupe."
       },
       "response": []
     },
@@ -215,7 +224,8 @@
             "groups",
             "6b080332ee94e4d858d5905b"
           ]
-        }
+        },
+        "description": "Supprime définitivement un groupe à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et entraîne la suppression de toutes les données associées au groupe."
       },
       "response": []
     },
@@ -241,7 +251,8 @@
           "path": [
             "events"
           ]
-        }
+        },
+        "description": "Crée un nouvel événement sur la plateforme. Le corps de la requête doit contenir le nom, la description, les dates de début et de fin, le lieu, la visibilité, les organisateurs, ainsi que les options activées (billetterie, liste de courses, covoiturage). Retourne l'objet événement créé avec son identifiant unique."
       },
       "response": []
     },
@@ -258,7 +269,8 @@
           "path": [
             "events"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les événements disponibles sur la plateforme. Retourne un tableau d'objets événement avec leurs informations principales (nom, dates, lieu, visibilité, etc.)."
       },
       "response": []
     },
@@ -276,7 +288,8 @@
             "events",
             "6b080561ee94e4d858d59071"
           ]
-        }
+        },
+        "description": "Récupère les détails complets d'un événement à partir de son identifiant unique passé dans l'URL. Retourne toutes les informations de l'événement (nom, description, dates, lieu, organisateurs, options activées, etc.)."
       },
       "response": []
     },
@@ -303,7 +316,8 @@
             "events",
             "6b080561ee94e4d858d59071"
           ]
-        }
+        },
+        "description": "Met à jour le lieu d'un événement identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `location` avec la nouvelle adresse ou le nouveau nom du lieu."
       },
       "response": []
     },
@@ -321,7 +335,8 @@
             "events",
             "6b080561ee94e4d858d59071"
           ]
-        }
+        },
+        "description": "Supprime définitivement un événement à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et supprime toutes les données associées (discussions, albums, sondages, billetterie, covoiturages, etc.)."
       },
       "response": []
     },
@@ -347,7 +362,8 @@
           "path": [
             "threads"
           ]
-        }
+        },
+        "description": "Crée une nouvelle discussion (thread) liée à un événement. Le corps de la requête doit contenir le titre de la discussion et l'identifiant de l'événement auquel elle est rattachée. Retourne l'objet discussion créé avec son identifiant unique."
       },
       "response": []
     },
@@ -375,7 +391,8 @@
             "6b0806ecee94e4d858d5907e",
             "messages"
           ]
-        }
+        },
+        "description": "Publie un nouveau message dans une discussion identifiée par son ID dans l'URL. Le corps de la requête doit contenir l'identifiant de l'auteur et le contenu textuel du message. Retourne l'objet message créé."
       },
       "response": []
     },
@@ -405,7 +422,8 @@
             "6b080735ee94e4d858d59080",
             "comments"
           ]
-        }
+        },
+        "description": "Ajoute un commentaire à un message spécifique dans une discussion. Les IDs de la discussion et du message sont passés dans l'URL. Le corps de la requête doit contenir l'identifiant de l'auteur et le contenu textuel du commentaire."
       },
       "response": []
     },
@@ -422,7 +440,8 @@
           "path": [
             "threads"
           ]
-        }
+        },
+        "description": "Récupère la liste de toutes les discussions disponibles sur la plateforme. Retourne un tableau d'objets discussion avec leur titre, l'événement associé et les métadonnées de création."
       },
       "response": []
     },
@@ -449,7 +468,8 @@
             "threads",
             "6b0806ecee94e4d858d5907e"
           ]
-        }
+        },
+        "description": "Met à jour le titre d'une discussion identifiée par son ID dans l'URL. Le corps de la requête doit contenir le champ `title` avec le nouveau titre souhaité pour la discussion."
       },
       "response": []
     },
@@ -476,7 +496,8 @@
             "threads",
             "6b0806ecee94e4d858d5907e"
           ]
-        }
+        },
+        "description": "Supprime définitivement une discussion à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et entraîne la suppression de tous les messages et commentaires associés à cette discussion."
       },
       "response": []
     },
@@ -502,7 +523,8 @@
           "path": [
             "albums"
           ]
-        }
+        },
+        "description": "Crée un nouvel album photo lié à un événement. Le corps de la requête doit contenir le titre de l'album et l'identifiant de l'événement associé. Retourne l'objet album créé avec son identifiant unique."
       },
       "response": []
     },
@@ -530,7 +552,8 @@
             "6b080a82ee94e4d858d59092",
             "photos"
           ]
-        }
+        },
+        "description": "Ajoute une photo à un album identifié par son ID dans l'URL. Le corps de la requête doit contenir l'URL de la photo, une légende (caption) et l'identifiant de l'utilisateur qui la publie. Retourne l'objet photo créé."
       },
       "response": []
     },
@@ -560,7 +583,8 @@
             "6b080ab3ee94e4d858d59096",
             "comments"
           ]
-        }
+        },
+        "description": "Ajoute un commentaire à une photo spécifique dans un album. Les IDs de l'album et de la photo sont passés dans l'URL. Le corps de la requête doit contenir l'identifiant de l'auteur et le contenu textuel du commentaire."
       },
       "response": []
     },
@@ -577,7 +601,8 @@
           "path": [
             "albums"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les albums photo disponibles sur la plateforme. Retourne un tableau d'objets album avec leur titre, l'événement associé et les métadonnées de création."
       },
       "response": []
     },
@@ -604,7 +629,8 @@
             "albums",
             "6b080a82ee94e4d858d59092"
           ]
-        }
+        },
+        "description": "Met à jour le titre d'un album photo identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `title` avec le nouveau titre souhaité pour l'album."
       },
       "response": []
     },
@@ -622,7 +648,8 @@
             "albums",
             "6b080a82ee94e4d858d59092"
           ]
-        }
+        },
+        "description": "Supprime définitivement un album photo à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et entraîne la suppression de toutes les photos et commentaires associés à cet album."
       },
       "response": []
     },
@@ -648,7 +675,8 @@
           "path": [
             "polls"
           ]
-        }
+        },
+        "description": "Crée un nouveau sondage lié à un événement. Le corps de la requête doit contenir le titre, l'identifiant de l'événement, l'identifiant du créateur et une liste de questions avec leurs options de réponse. Retourne l'objet sondage créé avec son identifiant unique."
       },
       "response": []
     },
@@ -676,7 +704,8 @@
             "6b080cc7ee94e4d858d590a4",
             "vote"
           ]
-        }
+        },
+        "description": "Soumet le vote d'un utilisateur pour une option d'une question dans un sondage. L'ID du sondage est passé dans l'URL. Le corps de la requête doit contenir l'identifiant de l'utilisateur, l'identifiant de la question et l'identifiant de l'option choisie."
       },
       "response": []
     },
@@ -693,7 +722,8 @@
           "path": [
             "polls"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les sondages disponibles sur la plateforme. Retourne un tableau d'objets sondage avec leur titre, l'événement associé, le créateur et les questions."
       },
       "response": []
     },
@@ -720,7 +750,8 @@
             "polls",
             "6b080cc7ee94e4d858d590a4"
           ]
-        }
+        },
+        "description": "Met à jour le titre d'un sondage identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `title` avec le nouveau titre souhaité pour le sondage."
       },
       "response": []
     },
@@ -738,7 +769,8 @@
             "polls",
             "6b080cc7ee94e4d858d590a4"
           ]
-        }
+        },
+        "description": "Supprime définitivement un sondage à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et supprime toutes les questions, options et votes associés à ce sondage."
       },
       "response": []
     },
@@ -765,7 +797,8 @@
             "ticketing",
             "types"
           ]
-        }
+        },
+        "description": "Crée un nouveau type de billet pour un événement. Le corps de la requête doit contenir l'identifiant de l'événement, le nom du pass, le prix unitaire et la quantité disponible. Retourne l'objet type de billet créé avec son identifiant unique."
       },
       "response": []
     },
@@ -792,7 +825,8 @@
             "ticketing",
             "buy"
           ]
-        }
+        },
+        "description": "Permet à un utilisateur d'acheter un billet pour un événement. Le corps de la requête doit contenir l'identifiant du type de billet choisi, ainsi que les informations personnelles de l'acheteur (nom, prénom, e-mail et adresse). Retourne le billet acheté avec ses détails."
       },
       "response": []
     },
@@ -810,7 +844,8 @@
             "ticketing",
             "types"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les types de billets disponibles sur la plateforme. Retourne un tableau d'objets type de billet avec leur nom, prix, quantité disponible et l'événement associé."
       },
       "response": []
     },
@@ -828,7 +863,8 @@
             "ticketing",
             "tickets"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les billets vendus sur la plateforme. Retourne un tableau d'objets billet avec les informations de l'acheteur, le type de billet et l'événement correspondant. Utile pour le suivi des ventes par les organisateurs."
       },
       "response": []
     },
@@ -854,7 +890,8 @@
           "path": [
             "shopping-lists"
           ]
-        }
+        },
+        "description": "Ajoute un article à la liste de courses d'un événement. Le corps de la requête doit contenir l'identifiant de l'événement, l'identifiant de l'utilisateur responsable, le nom de l'article, la quantité souhaitée et l'heure d'arrivée prévue. Retourne l'objet article créé avec son identifiant unique."
       },
       "response": []
     },
@@ -871,7 +908,8 @@
           "path": [
             "shopping-lists"
           ]
-        }
+        },
+        "description": "Récupère la liste de tous les articles des listes de courses sur la plateforme. Retourne un tableau d'objets article avec le nom, la quantité, l'utilisateur responsable et l'événement associé."
       },
       "response": []
     },
@@ -898,7 +936,8 @@
             "shopping-lists",
             "6b08112cee94e4d858d590d0"
           ]
-        }
+        },
+        "description": "Met à jour la quantité d'un article de la liste de courses identifié par son ID dans l'URL. Le corps de la requête doit contenir le champ `quantity` avec la nouvelle valeur souhaitée."
       },
       "response": []
     },
@@ -916,7 +955,8 @@
             "shopping-lists",
             "6b08112cee94e4d858d590d0"
           ]
-        }
+        },
+        "description": "Supprime définitivement un article de la liste de courses à partir de son identifiant unique passé dans l'URL. Cette action est irréversible."
       },
       "response": []
     },
@@ -942,7 +982,8 @@
           "path": [
             "carpools"
           ]
-        }
+        },
+        "description": "Crée une nouvelle offre de covoiturage liée à un événement. Le corps de la requête doit contenir l'identifiant de l'événement, l'identifiant du conducteur, le lieu de départ, l'heure de départ, le prix par passager, le nombre de places disponibles et le délai d'attente maximum. Retourne l'objet covoiturage créé avec son identifiant unique."
       },
       "response": []
     },
@@ -970,7 +1011,8 @@
             "6b08123eee94e4d858d590d6",
             "book"
           ]
-        }
+        },
+        "description": "Permet à un utilisateur de réserver une place dans une offre de covoiturage identifiée par son ID dans l'URL. Le corps de la requête doit contenir l'identifiant de l'utilisateur souhaitant rejoindre le trajet. Retourne la confirmation de réservation."
       },
       "response": []
     },
@@ -987,7 +1029,8 @@
           "path": [
             "carpools"
           ]
-        }
+        },
+        "description": "Récupère la liste de toutes les offres de covoiturage disponibles sur la plateforme. Retourne un tableau d'objets covoiturage avec le conducteur, le lieu de départ, l'heure, le prix et le nombre de places restantes."
       },
       "response": []
     },
@@ -1014,7 +1057,8 @@
             "carpools",
             "6b08123eee94e4d858d590d6"
           ]
-        }
+        },
+        "description": "Met à jour les informations d'une offre de covoiturage identifiée par son ID dans l'URL. Le corps de la requête peut contenir le nombre de places disponibles et/ou le prix par passager mis à jour."
       },
       "response": []
     },
@@ -1032,7 +1076,8 @@
             "carpools",
             "6b08123eee94e4d858d590d6"
           ]
-        }
+        },
+        "description": "Supprime définitivement une offre de covoiturage à partir de son identifiant unique passé dans l'URL. Cette action est irréversible et annule toutes les réservations associées à cette offre."
       },
       "response": []
     }
