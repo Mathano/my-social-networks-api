@@ -1,0 +1,1046 @@
+{
+  "info": {
+    "_postman_id": "6c622f23-557d-4338-aa24-312049b8a5c8",
+    "name": "My Social Networks API v2.0.0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60283780",
+    "_collection_link": "https://go.postman.co/collection/60283780-6c622f23-557d-4338-aa24-312049b8a5c8?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "creer_utilisateur",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"firstname\": \"Alice\",\r\n  \"lastname\": \"Dupont\",\r\n  \"email\": \"alice@mail.com\",\r\n  \"city\": \"Paris\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/users",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_utilisateur",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/users",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "afficher_utilisateur",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/users/6b07ff5cee94e4d858d59043",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "users",
+            "6b07ff5cee94e4d858d59043"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_bio",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"bio\": \"Organisatrice d'événements tech\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/users/6b07ff5cee94e4d858d59043",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "users",
+            "6b07ff5cee94e4d858d59043"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_utilisateur",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/users/6b07ff5cee94e4d858d59043",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "users",
+            "6b07ff5cee94e4d858d59043"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_groupe",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Communauté JS Paris\",\r\n  \"description\": \"Groupe de développeurs JavaScript\",\r\n  \"type\": \"public\",\r\n  \"allowMemberPosts\": true,\r\n  \"allowMemberEvents\": true,\r\n  \"admins\": [\"6b07ff5cee94e4d858d59043\"],\r\n  \"members\": [\"6b07ff5cee94e4d858d59043\"]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/groups",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "groups"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_groupe",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/groups",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "groups"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "afficher_groupe",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/groups/6b080332ee94e4d858d5905b",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "groups",
+            "6b080332ee94e4d858d5905b"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_description",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"description\": \"Communauté officielle JS à Paris\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/groups/6b080332ee94e4d858d5905b",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "groups",
+            "6b080332ee94e4d858d5905b"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_groupe",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/groups/6b080332ee94e4d858d5905b",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "groups",
+            "6b080332ee94e4d858d5905b"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_evenement",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Hackathon Node.js\",\r\n  \"description\": \"24h de développement d'API\",\r\n  \"startDate\": \"2026-12-10T09:00:00Z\",\r\n  \"endDate\": \"2026-12-11T18:00:00Z\",\r\n  \"location\": \"Station F, Paris\",\r\n  \"coverPhoto\": \"https://example.com/hackathon.jpg\",\r\n  \"visibility\": \"public\",\r\n  \"organizers\": [\"6b07ff5cee94e4d858d59043\"],\r\n  \"hasTicketing\": true,\r\n  \"hasShoppingList\": true,\r\n  \"hasCarpooling\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/events",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_evenement",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/events",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "afficher_evenement",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/events/6b080561ee94e4d858d59071",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "events",
+            "6b080561ee94e4d858d59071"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_lieu",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"location\": \"La Défense, Paris\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/events/6b080561ee94e4d858d59071",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "events",
+            "6b080561ee94e4d858d59071"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_evenement",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/events/6b080561ee94e4d858d59071",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "events",
+            "6b080561ee94e4d858d59071"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_discussion",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Infos pratiques Hackathon\",\r\n  \"event\": \"6b080561ee94e4d858d59071\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/threads",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_message",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"author\": \"6b07ff5cee94e4d858d59043\",\r\n  \"content\": \"Bienvenue à tous les participants !\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/threads/6b0806ecee94e4d858d5907e/messages",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads",
+            "6b0806ecee94e4d858d5907e",
+            "messages"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "commenter_message",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"author\": \"6b07ff5cee94e4d858d59043\",\r\n  \"content\": \"Pensez à prendre vos chargeurs.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/threads/6b0806ecee94e4d858d5907e/messages/6b080735ee94e4d858d59080/comments",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads",
+            "6b0806ecee94e4d858d5907e",
+            "messages",
+            "6b080735ee94e4d858d59080",
+            "comments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_discussion",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/threads",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_titre",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Questions & Infos Hackathon\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/threads/6b0806ecee94e4d858d5907e",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads",
+            "6b0806ecee94e4d858d5907e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_discussion",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Questions & Infos Hackathon\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/threads/6b0806ecee94e4d858d5907e",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "threads",
+            "6b0806ecee94e4d858d5907e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_album",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Souvenirs Hackathon 2026\",\r\n  \"event\": \"6b080561ee94e4d858d59071\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/albums",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ajouter_photo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"url\": \"https://example.com/photo1.jpg\",\r\n  \"caption\": \"Lancement du hackathon\",\r\n  \"postedBy\": \"6b07ff5cee94e4d858d59043\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/albums/6b080a82ee94e4d858d59092/photos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums",
+            "6b080a82ee94e4d858d59092",
+            "photos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "commenter_photo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"author\": \"6b07ff5cee94e4d858d59043\",\r\n  \"content\": \"Super ambiance !\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/albums/6b080a82ee94e4d858d59092/photos/6b080ab3ee94e4d858d59096/comments",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums",
+            "6b080a82ee94e4d858d59092",
+            "photos",
+            "6b080ab3ee94e4d858d59096",
+            "comments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_album",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/albums",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_album",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Album Officiel Hackathon\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/albums/6b080a82ee94e4d858d59092",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums",
+            "6b080a82ee94e4d858d59092"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_album",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/albums/6b080a82ee94e4d858d59092",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "albums",
+            "6b080a82ee94e4d858d59092"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_sondage",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Menu du midi\",\r\n  \"event\": \"6b080561ee94e4d858d59071\",\r\n  \"createdBy\": \"6b07ff5cee94e4d858d59043\",\r\n  \"questions\": [\r\n    {\r\n      \"questionText\": \"Que préférez-vous manger ?\",\r\n      \"options\": [\r\n        { \"text\": \"Pizzas\" },\r\n        { \"text\": \"Sushis\" }\r\n      ]\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/polls",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "polls"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_vote",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": \"6b07ff5cee94e4d858d59043\",\r\n  \"questionId\": \"6b080cc7ee94e4d858d590a5\",\r\n  \"optionId\": \"6b080cc7ee94e4d858d590a6\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/polls/6b080cc7ee94e4d858d590a4/vote",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "polls",
+            "6b080cc7ee94e4d858d590a4",
+            "vote"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_sondage",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/polls",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "polls"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_sondage",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Sondage repas du midi\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/polls/6b080cc7ee94e4d858d590a4",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "polls",
+            "6b080cc7ee94e4d858d590a4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_sondage",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/polls/6b080cc7ee94e4d858d590a4",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "polls",
+            "6b080cc7ee94e4d858d590a4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_billeterie",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"event\": \"6b080561ee94e4d858d59071\",\r\n  \"name\": \"Pass Visiteur\",\r\n  \"price\": 15,\r\n  \"quantity\": 100\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/ticketing/types",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "ticketing",
+            "types"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "acheter_billet",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"ticketType\": \"6b080e44ee94e4d858d590bb\",\r\n  \"lastname\": \"Bernard\",\r\n  \"firstname\": \"Claire\",\r\n  \"email\": \"claire.bernard@mail.com\",\r\n  \"address\": \"12 avenue de la République, 75011 Paris\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/ticketing/buy",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "ticketing",
+            "buy"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_billeterie",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/ticketing/types",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "ticketing",
+            "types"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_billet_vendu",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/ticketing/tickets",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "ticketing",
+            "tickets"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_course",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"event\": \"6b080561ee94e4d858d59071\",\r\n  \"user\": \"6b07ff5cee94e4d858d59043\",\r\n  \"name\": \"Bouteilles de jus d'orange\",\r\n  \"quantity\": 6,\r\n  \"arrivalTime\": \"09:15\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/shopping-lists",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "shopping-lists"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_course",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/shopping-lists",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "shopping-lists"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_course",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"quantity\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/shopping-lists/6b08112cee94e4d858d590d0",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "shopping-lists",
+            "6b08112cee94e4d858d590d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "supp_course",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/shopping-lists/6b08112cee94e4d858d590d0",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "shopping-lists",
+            "6b08112cee94e4d858d590d0"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "creer_covoiturage",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"event\": \"6b080561ee94e4d858d59071\",\r\n  \"driver\": \"6b07ff5cee94e4d858d59043\",\r\n  \"departureLocation\": \"Créteil Université\",\r\n  \"departureTime\": \"08:00\",\r\n  \"price\": 5,\r\n  \"availableSeats\": 3,\r\n  \"maxDelayMinutes\": 20\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/carpools",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "carpools"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "reserver_covoiturage",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userId\": \"6b07ff5cee94e4d858d59043\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/carpools/6b08123eee94e4d858d590d6/book",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "carpools",
+            "6b08123eee94e4d858d590d6",
+            "book"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "liste_covoiturage",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/carpools",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "carpools"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_covoiturage",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"availableSeats\": 2,\r\n  \"price\": 4\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/carpools/6b08123eee94e4d858d590d6",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "carpools",
+            "6b08123eee94e4d858d590d6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "modif_covoiturage Copy",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/carpools/6b08123eee94e4d858d590d6",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "carpools",
+            "6b08123eee94e4d858d590d6"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": ""
+    }
+  ]
+}
