@@ -1063,7 +1063,7 @@
       "response": []
     },
     {
-      "name": "modif_covoiturage Copy",
+      "name": "supp_covoiturage",
       "request": {
         "method": "DELETE",
         "header": [],
